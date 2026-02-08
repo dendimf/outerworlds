@@ -1,9 +1,11 @@
-# Nuxt dev/build outputs
-.output
-.data
+# Next.js
+/.next/
+/out/
+next-env.d.ts
+
+# Nuxt (old - can be removed later)
 .nuxt
-.nitro
-.cache
+.output
 dist
 
 # Node dependencies

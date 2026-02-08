@@ -18,6 +18,7 @@ export interface Planet {
   order: number;
   color: string; // Hex for 3D representation
   texture_map?: string; // Path to texture
+  ring_texture?: string; // Path to ring texture (optional)
 }
 
 export interface GalleryItem {
